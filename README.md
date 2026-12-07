@@ -1,7 +1,7 @@
 # 대본 → 음성 자동 변환기 (Script to Speech)
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
-![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey)
 ![GUI](https://img.shields.io/badge/GUI-tkinter-orange)
 ![TTS](https://img.shields.io/badge/TTS-edge--tts%20%7C%20ElevenLabs-blueviolet)
 
